@@ -650,7 +650,7 @@ with tab3:
                 marker_colors=['#ef4444', '#f59e0b', '#3b82f6', '#10b981']
             )])
             fig.update_layout(height=350, showlegend=True)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, use_container_width=True, key="chart_1")
         
         with col2:
             # Department performance
@@ -663,7 +663,7 @@ with tab3:
                 marker_color='#667eea'
             )])
             fig.update_layout(height=350, xaxis_tickangle=-45)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, use_container_width=True, key="chart_2")
         
         st.markdown("---")
         
@@ -685,7 +685,7 @@ with tab3:
                 textposition='auto'
             )])
             fig.update_layout(height=300)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, use_container_width=True, key="chart_3")
         
         with col2:
             # Category distribution
@@ -699,7 +699,7 @@ with tab3:
                 marker_color='#8b5cf6'
             )])
             fig.update_layout(height=300)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, use_container_width=True, key="chart_4")
         
         st.markdown("---")
         
@@ -776,7 +776,7 @@ with tab4:
                     yaxis_title="Hours",
                     height=400
                 )
-                st.plotly_chart(fig, use_container_width=True)
+                st.plotly_chart(fig, use_container_width=True, key="chart_5")
             else:
                 st.info("No resolution time data available")
         
@@ -794,7 +794,7 @@ with tab4:
                     yaxis_title="Count",
                     height=400
                 )
-                st.plotly_chart(fig, use_container_width=True)
+                st.plotly_chart(fig, use_container_width=True, key="chart_6")
             else:
                 st.info("No SLA data available")
         
@@ -816,7 +816,7 @@ with tab4:
                         marker_colors=['#10b981', '#3b82f6', '#ef4444']
                     )])
                     fig.update_layout(title="Sentiment Distribution", height=350)
-                    st.plotly_chart(fig, use_container_width=True)
+                    st.plotly_chart(fig, use_container_width=True, key="chart_7")
                 else:
                     st.info("No sentiment data")
             
@@ -843,7 +843,7 @@ with tab4:
                         height=350,
                         xaxis_tickangle=-45
                     )
-                    st.plotly_chart(fig, use_container_width=True)
+                    st.plotly_chart(fig, use_container_width=True, key="chart_8")
                 except Exception as e:
                     st.warning(f"Could not create sentiment by department chart: {e}")
         else:
@@ -920,7 +920,7 @@ with tab4:
             yaxis_title="Number of Tickets",
             height=400
         )
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, use_container_width=True, key="chart_9")
         
         st.markdown("---")
         
@@ -971,7 +971,7 @@ with tab4:
             yaxis_title="Number of Tickets",
             height=400
         )
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, use_container_width=True, key="chart_10")
 
 # TAB 5: All Tickets
 with tab5:
